@@ -3,7 +3,7 @@
 A Machine Learning web application that predicts the selling price of a bike using **Multiple Linear Regression (MLR)**.
 Built with Python and deployed using Streamlit.
 
----
+
 
 ## 📊 Project Overview
 
@@ -18,7 +18,7 @@ This project demonstrates an end-to-end Machine Learning workflow:
 * 📌 Data Visualization (Actual vs Predicted, Residual Plot)
 * 📌 Deployment using Streamlit
 
----
+
 
 ## 🧠 Key Learning
 
@@ -32,7 +32,7 @@ Through this project, I learned:
 * How to evaluate model performance
 * How to convert an ML model into a web application
 
----
+
 
 ## 🛠️ Tech Stack
 
@@ -62,12 +62,10 @@ Through this project, I learned:
 * Try advanced models (Random Forest, XGBoost)
 * Improve Streamlit UI/UX
 
----
-
 ## 🙌 Connect with Me
 
 If you like this project, feel free to connect and share your feedback!
 
----
+
 
 ⭐ Don’t forget to **star the repo** if you found it useful!
