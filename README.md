@@ -52,6 +52,7 @@ Through this project, I learned:
 * **R² Score:** ~0.62
 
 👉 The model performs moderately well and captures key patterns in the dataset.
+This one step is important when you want to verify is model performance is perfect or not working well or not..
 
 
 
